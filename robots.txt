@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ranahassaan01.github.io/seowithhassaan/sitemap.xml
