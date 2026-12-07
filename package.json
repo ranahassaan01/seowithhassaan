@@ -1,0 +1,12 @@
+{
+  "name": "hassaan-rana-seo-website",
+  "version": "1.0.0",
+  "description": "Personal SEO consultant and services website for Muhammad Hassaan Rana",
+  "scripts": {
+    "dev": "browser-sync start --server --files \"**/*.html\" \"assets/**/*.css\" \"assets/**/*.js\" --port 3000 --no-notify",
+    "build": "node -e \"console.log('Static site ready - no build step required.')\""
+  },
+  "devDependencies": {
+    "browser-sync": "^3.0.3"
+  }
+}

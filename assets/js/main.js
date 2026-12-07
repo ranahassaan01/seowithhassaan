@@ -126,6 +126,18 @@
   });
 
   /* --------------------------------------------------------------------------
+     Sidebar Services Dropdown
+     -------------------------------------------------------------------------- */
+  document.querySelectorAll('.nav-dropdown-toggle').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const dropdown = btn.closest('.nav-dropdown');
+      if (!dropdown) return;
+      const isOpen = dropdown.classList.toggle('open');
+      btn.setAttribute('aria-expanded', String(isOpen));
+    });
+  });
+
+  /* --------------------------------------------------------------------------
      About Me Read More Toggle
      -------------------------------------------------------------------------- */
   const aboutToggle = document.getElementById('aboutToggle');

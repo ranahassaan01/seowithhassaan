@@ -84,18 +84,32 @@
         </div>
         <div class="nav-group">
           <div class="nav-label">GETTING STARTED</div>
-          <a class="nav-link active" href="#overview"><span class="nav-icon">⌂</span> Overview</a>
-          <a class="nav-link" href="#about"><span class="nav-icon">○</span> About me</a>
+          <a class="nav-link active" href="#overview"><span class="nav-icon">⌂</span> Home</a>
+          <a class="nav-link" href="#about"><span class="nav-icon">○</span> About</a>
         </div>
         <div class="nav-group">
           <div class="nav-label">MY WORK</div>
-          <a class="nav-link" href="#services"><span class="nav-icon">▤</span> SEO services</a>
+          <div class="nav-dropdown">
+            <div class="nav-dropdown-row">
+              <a class="nav-link" href="#services"><span class="nav-icon">▤</span> Services</a>
+              <button type="button" class="nav-dropdown-toggle" aria-expanded="false" aria-label="Toggle Services menu">▾</button>
+            </div>
+            <div class="nav-sublist">
+              <a class="nav-sublink" href="services/technical-seo/">Technical SEO</a>
+              <a class="nav-sublink" href="services/on-page-seo/">On-Page SEO</a>
+              <a class="nav-sublink" href="services/off-page-seo/">Off-Page SEO</a>
+              <a class="nav-sublink" href="services/local-seo/">Local SEO</a>
+              <a class="nav-sublink" href="services/seo-audit/">SEO Audit</a>
+              <a class="nav-sublink" href="services/keyword-research/">Keyword Research</a>
+              <a class="nav-sublink" href="services/">All Services</a>
+            </div>
+          </div>
           <a class="nav-link" href="#projects"><span class="nav-icon">▧</span> Projects</a>
           <a class="nav-link" href="#case-studies"><span class="nav-icon">◫</span> Case studies</a>
         </div>
         <div class="nav-group">
           <div class="nav-label">RESOURCES</div>
-          <a class="nav-link" href="#blogs"><span class="nav-icon">✎</span> Blogs</a>
+          <a class="nav-link" href="#blogs"><span class="nav-icon">✎</span> Blog</a>
           <a class="nav-link" href="#updates"><span class="nav-icon">◷</span> SEO updates</a>
         </div>
         <div class="sidebar-bottom">
@@ -156,33 +170,47 @@
       <section id="services" class="doc-section">
         <div class="section-kicker">02 — WHAT I DO</div>
         <h2>SEO services</h2>
-        <p>SEO work depends on the website, its goals and the problems holding it back. These are the areas I focus on.
-        </p>
+        <p>Focused SEO services designed to improve crawlability, search relevance, local visibility, and organic rankings.</p>
         <div class="service-grid">
           <article class="service-card">
-            <div class="card-icon">⌕</div>
+            <div class="card-icon">⚙</div>
             <h3>Technical SEO</h3>
-            <p>Reviewing the technical foundations that help search engines access, understand and index a website.</p>
-            <a href="#contact">Discuss a project <span>→</span></a>
+            <p>Fixing crawling, indexing, site speed, and technical architecture so search engines can access your site cleanly.</p>
+            <a href="services/technical-seo/">Learn More <span>→</span></a>
           </article>
           <article class="service-card">
             <div class="card-icon">▤</div>
             <h3>On-Page SEO</h3>
-            <p>Improving page structure, content relevance, titles, headings and internal linking.</p><a
-              href="#contact">Discuss a project <span>→</span></a>
+            <p>Optimizing headings, content structure, metadata, and internal links around real search intent.</p>
+            <a href="services/on-page-seo/">Learn More <span>→</span></a>
+          </article>
+          <article class="service-card">
+            <div class="card-icon">↗</div>
+            <h3>Off-Page SEO</h3>
+            <p>Building domain authority and trust through ethical link building, brand mentions, and digital outreach.</p>
+            <a href="services/off-page-seo/">Learn More <span>→</span></a>
           </article>
           <article class="service-card">
             <div class="card-icon">⌖</div>
             <h3>Local SEO</h3>
-            <p>Helping local businesses strengthen their visibility in location-based search results.</p><a
-              href="#contact">Discuss a project <span>→</span></a>
+            <p>Strengthening Google Business Profile, local citations, and location pages to attract nearby customers.</p>
+            <a href="services/local-seo/">Learn More <span>→</span></a>
+          </article>
+          <article class="service-card">
+            <div class="card-icon">⌕</div>
+            <h3>SEO Audit</h3>
+            <p>Comprehensive website diagnostics uncovering technical bottlenecks, content gaps, and ranking opportunities.</p>
+            <a href="services/seo-audit/">Learn More <span>→</span></a>
           </article>
           <article class="service-card">
             <div class="card-icon">✎</div>
-            <h3>SEO Content Strategy</h3>
-            <p>Planning useful content around search intent, relevant topics and the needs of an audience.</p><a
-              href="#contact">Discuss a project <span>→</span></a>
+            <h3>Keyword Research</h3>
+            <p>Identifying high-intent search terms and mapping them to pages that drive qualified organic traffic.</p>
+            <a href="services/keyword-research/">Learn More <span>→</span></a>
           </article>
+        </div>
+        <div class="section-actions">
+          <a class="button button-primary" href="services/">Explore All Services <span>→</span></a>
         </div>
       </section>
 
@@ -220,23 +248,23 @@
             <span class="blog-tag">TECHNICAL SEO</span>
             <h3>How search engines crawl and index modern websites</h3>
             <p>A practical look at crawl budget, sitemaps, internal links, and fixing indexing bottlenecks.</p>
-            <a href="blog/technical-seo-crawling-indexing.html">Read article <span>→</span></a>
+            <a href="technical-seo-crawling-indexing/">Read article <span>→</span></a>
           </article>
           <article class="blog-card">
             <span class="blog-tag">ON-PAGE SEO</span>
             <h3>Structuring headings and content for search intent</h3>
             <p>How clear page hierarchy and topic coverage help pages rank without keyword stuffing.</p>
-            <a href="blog/on-page-seo-search-intent.html">Read article <span>→</span></a>
+            <a href="on-page-seo-search-intent/">Read article <span>→</span></a>
           </article>
           <article class="blog-card">
             <span class="blog-tag">LOCAL SEO</span>
             <h3>Improving local search visibility for small businesses</h3>
             <p>Key signals that matter for Google Business Profile, local citations, and location pages.</p>
-            <a href="blog/local-seo-small-businesses.html">Read article <span>→</span></a>
+            <a href="local-seo-small-businesses/">Read article <span>→</span></a>
           </article>
         </div>
         <div class="section-actions">
-          <a class="button button-secondary" href="blogs.html">Read more blogs <span>→</span></a>
+          <a class="button button-secondary" href="blog/">Read more blogs <span>→</span></a>
         </div>
       </section>
 
